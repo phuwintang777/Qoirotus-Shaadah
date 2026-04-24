@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>learning english is fun</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;800&family=Nunito:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>🌟 let's learn english for kids! 🌟</h1>
+        <p>Pilih kategori yang ingin kamu pelajari hari ini</p>
+    </header>
+
+    <nav class="categories">
+        <button class="nav-btn active" data-target="animals">🐶 Hewan (Animals)</button>
+        <button class="nav-btn" data-target="colors">🎨 Warna (Colors)</button>
+        <button class="nav-btn" data-target="numbers">🔢 Angka (Numbers)</button>
+        <button class="nav-btn" data-target="fruits">🍎 Buah (Fruits)</button>
+        <button class="nav-btn quiz-btn" data-target="quiz">🎮 Kuis (Quiz!)</button>
+    </nav>
+
+    <main id="content-area">
+        <!-- Section Animals -->
+        <section id="animals" class="category-section active">
+            <h2>Hewan (Animals)</h2>
+            <div class="card-grid">
+                <div class="card" data-word="Dog">
+                    <div class="emoji">🐶</div>
+                    <div class="word-en">Dog</div>
+                    <div class="word-id">Anjing</div>
+                </div>
+                <div class="card" data-word="Cat">
+                    <div class="emoji">🐱</div>
+                    <div class="word-en">Cat</div>
+                    <div class="word-id">Kucing</div>
+                </div>
+                <div class="card" data-word="Elephant">
+                    <div class="emoji">🐘</div>
+                    <div class="word-en">Elephant</div>
+                    <div class="word-id">Gajah</div>
+                </div>
+                <div class="card" data-word="Lion">
+                    <div class="emoji">🦁</div>
+                    <div class="word-en">Lion</div>
+                    <div class="word-id">Singa</div>
+                </div>
+                <div class="card" data-word="Bird">
+                    <div class="emoji">🐦</div>
+                    <div class="word-en">Bird</div>
+                    <div class="word-id">Burung</div>
+                </div>
+                <div class="card" data-word="Fish">
+                    <div class="emoji">🐟</div>
+                    <div class="word-en">Fish</div>
+                    <div class="word-id">Ikan</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Colors -->
+        <section id="colors" class="category-section">
+            <h2>Warna (Colors)</h2>
+            <div class="card-grid">
+                <div class="card" data-word="Red">
+                    <div class="color-box" style="background-color: #ff4d4d;"></div>
+                    <div class="word-en">Red</div>
+                    <div class="word-id">Merah</div>
+                </div>
+                <div class="card" data-word="Blue">
+                    <div class="color-box" style="background-color: #4da6ff;"></div>
+                    <div class="word-en">Blue</div>
+                    <div class="word-id">Biru</div>
+                </div>
+                <div class="card" data-word="Green">
+                    <div class="color-box" style="background-color: #4dff4d;"></div>
+                    <div class="word-en">Green</div>
+                    <div class="word-id">Hijau</div>
+                </div>
+                <div class="card" data-word="Yellow">
+                    <div class="color-box" style="background-color: #ffff4d;"></div>
+                    <div class="word-en">Yellow</div>
+                    <div class="word-id">Kuning</div>
+                </div>
+                <div class="card" data-word="Black">
+                    <div class="color-box" style="background-color: #333;"></div>
+                    <div class="word-en">Black</div>
+                    <div class="word-id">Hitam</div>
+                </div>
+                <div class="card" data-word="White">
+                    <div class="color-box" style="background-color: #f2f2f2; border: 1px solid #ccc;"></div>
+                    <div class="word-en">White</div>
+                    <div class="word-id">Putih</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Numbers -->
+        <section id="numbers" class="category-section">
+            <h2>Angka (Numbers)</h2>
+            <div class="card-grid">
+                <div class="card" data-word="One">
+                    <div class="emoji">1️⃣</div>
+                    <div class="word-en">One</div>
+                    <div class="word-id">Satu</div>
+                </div>
+                <div class="card" data-word="Two">
+                    <div class="emoji">2️⃣</div>
+                    <div class="word-en">Two</div>
+                    <div class="word-id">Dua</div>
+                </div>
+                <div class="card" data-word="Three">
+                    <div class="emoji">3️⃣</div>
+                    <div class="word-en">Three</div>
+                    <div class="word-id">Tiga</div>
+                </div>
+                <div class="card" data-word="Four">
+                    <div class="emoji">4️⃣</div>
+                    <div class="word-en">Four</div>
+                    <div class="word-id">Empat</div>
+                </div>
+                <div class="card" data-word="Five">
+                    <div class="emoji">5️⃣</div>
+                    <div class="word-en">Five</div>
+                    <div class="word-id">Lima</div>
+                </div>
+                <div class="card" data-word="Ten">
+                    <div class="emoji">🔟</div>
+                    <div class="word-en">Ten</div>
+                    <div class="word-id">Sepuluh</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Fruits -->
+        <section id="fruits" class="category-section">
+            <h2>Buah (Fruits)</h2>
+            <div class="card-grid">
+                <div class="card" data-word="Apple">
+                    <div class="emoji">🍎</div>
+                    <div class="word-en">Apple</div>
+                    <div class="word-id">Apel</div>
+                </div>
+                <div class="card" data-word="Banana">
+                    <div class="emoji">🍌</div>
+                    <div class="word-en">Banana</div>
+                    <div class="word-id">Pisang</div>
+                </div>
+                <div class="card" data-word="Orange">
+                    <div class="emoji">🍊</div>
+                    <div class="word-en">Orange</div>
+                    <div class="word-id">Jeruk</div>
+                </div>
+                <div class="card" data-word="Grapes">
+                    <div class="emoji">🍇</div>
+                    <div class="word-en">Grapes</div>
+                    <div class="word-id">Anggur</div>
+                </div>
+                <div class="card" data-word="Strawberry">
+                    <div class="emoji">🍓</div>
+                    <div class="word-en">Strawberry</div>
+                    <div class="word-id">Stroberi</div>
+                </div>
+                <div class="card" data-word="Watermelon">
+                    <div class="emoji">🍉</div>
+                    <div class="word-en">Watermelon</div>
+                    <div class="word-id">Semangka</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Quiz -->
+        <section id="quiz" class="category-section">
+            <h2>Tebak Kata! (Quiz)</h2>
+            <div class="quiz-container">
+                <p id="quiz-question">Dengarkan kata ini, gambar apa yang cocok?</p>
+                <button id="play-quiz-word-btn" class="action-btn">🔊 Dengarkan Kata</button>
+                <div id="quiz-options" class="card-grid" style="margin-top: 20px;">
+                    <!-- Options will be generated by JS -->
+                </div>
+                <div id="quiz-feedback" class="feedback"></div>
+                <button id="next-quiz-btn" class="action-btn" style="display: none; margin-top: 20px;">Lanjut
+                    ➡️</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Klik kartu untuk mendengarkan pengucapannya!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
